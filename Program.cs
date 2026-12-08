@@ -88,5 +88,62 @@ Console.Write(max);
         {
             Console.WriteLine("NO");
         }
-    
+    //Zadacha5
+ int n5 = int.Parse(Console.ReadLine()!);
 
+        int[] arr5 = new int[n5];
+
+        for (int i5 = 0; i5 < n5; i5++)
+        {
+            arr5[i5] = int.Parse(Console.ReadLine()!);
+        }
+
+        for (int i5 = 0; i5 < n5; i5++)
+        {
+            int count5 = 0;
+
+            for (int j5 = 0; j5 < n5; j5++)
+            {
+                if (arr5[i5] == arr5[j5])
+                {
+                    count5++;
+                }
+            }
+
+            bool old5 = false;
+
+            for (int k5 = 0; k5 < i5; k5++)
+            {
+                if (arr5[i5] == arr5[k5])
+                {
+                    old5 = true;
+                }
+            }
+
+            if (count5 > 1 && old5 == false)
+            {
+                Console.Write(arr5[i5] + " ");
+            }
+        }
+        //Zadacha6
+     int n6 = int.Parse(Console.ReadLine()!);
+
+        int[] arr6 = new int[n6];
+
+        for (int i6 = 0; i6 < n6; i6++)
+        {
+            arr6[i6] = int.Parse(Console.ReadLine()!);
+        }
+
+        int min6 = arr6[0];
+
+        for (int i6 = 1; i6 < n6; i6++)
+        {
+            if (arr6[i6] < min6)
+            {
+                min6 = arr6[i6];
+            }
+        }
+
+        Console.WriteLine(min6);
+    
